@@ -126,7 +126,7 @@
         <tr w="100%" h="10"><td w="100%" h="100%"></td></tr>
         <tr w="100%">
             <td w="float">
-                <label color="6666aaff" fontsize="20" h="30" align="left,top">G3D</label>
+                <label color="6666aaff" fontsize="20" h="30" align="left,top">G3D Game Demo</label>
                 <br/>
                 <label h="20" fontsize="14" align="left,top">1.0.0</label>
                 <br/>
@@ -151,7 +151,7 @@
         <tr w="100%" h="10"><td w="100%" h="100%"></td></tr>
         <tr w="100%">
             <td w="float">
-                <label color="6666aaff" fontsize="20" h="30" align="left,top">J2ME模拟器</label>
+                <label color="6666aaff" fontsize="20" h="30" align="left,top">J2ME Emulator</label>
                 <br/>
                 <label h="20" fontsize="14" align="left,top">1.4.1.187</label>
                 <br/>
@@ -176,7 +176,7 @@
         <tr w="100%" h="10"><td w="100%" h="100%"></td></tr>
         <tr w="100%">
             <td w="float">
-                <label color="6666aaff" fontsize="20" h="30" align="left,top">Java编辑器</label>
+                <label color="6666aaff" fontsize="20" h="30" align="left,top">Java Compiler</label>
                 <br/>
                 <label h="20" fontsize="14" align="left,top">1.0.0</label>
                 <br/>
