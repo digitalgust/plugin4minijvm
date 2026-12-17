@@ -63,7 +63,7 @@
                 <label w="100%" color="bb8844ff" onclick='downloadPlugin("https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/ExApp.jar")'>GET IT</label>
             </td>
             <td w="90" h="90" align="hcenter,vcenter">
-                <img border="1" w="70" h="70" src="jar:https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
+                <img border="1" w="70" h="70" src="https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
             </td>
         </tr>
         <tr w="100%">
@@ -101,7 +101,7 @@
                 <label w="100%" color="bb8844ff" onclick='downloadPlugin("https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/ExGame.jar")'>GET IT</label>
             </td>
             <td w="90" h="90" align="hcenter,vcenter">
-                <img border="1" w="70" h="70" src="jar:https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
+                <img border="1" w="70" h="70" src="https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
             </td>
         </tr>
         <tr w="100%">
@@ -138,7 +138,7 @@
                 <label w="100%" color="bb8844ff" onclick='downloadPlugin("https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/g3ddemo.jar")'>GET IT</label>
             </td>
             <td w="90" h="90" align="hcenter,vcenter">
-                <img border="1" w="70" h="70" src="jar:https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
+                <img border="1" w="70" h="70" src="https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
             </td>
         </tr>
         <tr w="100%"><td w="100%" align="left,top">
@@ -163,7 +163,7 @@
                 <label w="100%" color="bb8844ff" onclick='downloadPlugin("https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/j2meemu.jar")'>GET IT</label>
             </td>
             <td w="90" h="90" align="hcenter,vcenter">
-                <img border="1" w="70" h="70" src="jar:https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
+                <img border="1" w="70" h="70" src="https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
             </td>
         </tr>
         <tr w="100%"><td w="100%" align="left,top">
@@ -188,7 +188,7 @@
                 <label w="100%" color="bb8844ff" onclick='downloadPlugin("https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/minicompiler.jar")'>GET IT</label>
             </td>
             <td w="90" h="90" align="hcenter,vcenter">
-                <img border="1" w="70" h="70" src="jar:https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
+                <img border="1" w="70" h="70" src="https://raw.githubusercontent.com/digitalgust/plugin4minijvm/main/plugins/hello.png"/>
             </td>
         </tr>
         <tr w="100%"><td w="100%" align="left,top">
